@@ -179,10 +179,10 @@
     "slug": "portal-de-revistas",
     "status": "down",
     "uptime": "98.76%",
-    "uptimeDay": "99.97%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "95.31%",
-    "uptimeYear": "96.59%",
+    "uptimeDay": "94.42%",
+    "uptimeWeek": "99.20%",
+    "uptimeMonth": "95.12%",
+    "uptimeYear": "96.57%",
     "time": 1646,
     "timeDay": 9281,
     "timeWeek": 3592,
@@ -213,7 +213,7 @@
       "2026-11-26": 153,
       "2026-12-06": 1413,
       "2026-12-05": 269,
-      "2026-12-16": 0
+      "2026-12-16": 80
     }
   },
   {
