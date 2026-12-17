@@ -4,17 +4,17 @@
     "url": "https://kimuk.conare.ac.cr/Search/Results?lookfor=&type=AllFields",
     "icon": "https://icons.duckduckgo.com/ip3/kimuk.conare.ac.cr.ico",
     "slug": "kimuk",
-    "status": "down",
-    "uptime": "98.67%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "92.50%",
-    "uptimeYear": "92.84%",
-    "time": 4568,
-    "timeDay": 2009,
-    "timeWeek": 6141,
-    "timeMonth": 5964,
-    "timeYear": 5584,
+    "status": "up",
+    "uptime": "98.66%",
+    "uptimeDay": "82.70%",
+    "uptimeWeek": "97.53%",
+    "uptimeMonth": "91.93%",
+    "uptimeYear": "92.79%",
+    "time": 4572,
+    "timeDay": 2975,
+    "timeWeek": 5866,
+    "timeMonth": 5906,
+    "timeYear": 5590,
     "dailyMinutesDown": {
       "2026-03-15": 271,
       "2026-03-16": 471,
@@ -75,7 +75,8 @@
       "2026-11-22": 418,
       "2026-12-05": 58,
       "2026-12-06": 359,
-      "2026-12-16": 0
+      "2026-12-17": 158,
+      "2026-12-16": 92
     }
   },
   {
@@ -93,7 +94,7 @@
     "timeDay": 878,
     "timeWeek": 1000,
     "timeMonth": 957,
-    "timeYear": 2196,
+    "timeYear": 2194,
     "dailyMinutesDown": {
       "2025-12-18": 22,
       "2025-12-19": 24,
@@ -188,7 +189,7 @@
     "timeDay": 743,
     "timeWeek": 3295,
     "timeMonth": 3596,
-    "timeYear": 1543,
+    "timeYear": 1544,
     "dailyMinutesDown": {
       "2025-12-18": 36,
       "2025-12-21": 115,
@@ -232,7 +233,7 @@
     "timeDay": 2643,
     "timeWeek": 2661,
     "timeMonth": 2849,
-    "timeYear": 2912,
+    "timeYear": 2913,
     "dailyMinutesDown": {
       "2025-12-26": 87,
       "2025-12-27": 59
@@ -253,7 +254,7 @@
     "timeDay": 595,
     "timeWeek": 625,
     "timeMonth": 534,
-    "timeYear": 601,
+    "timeYear": 602,
     "dailyMinutesDown": {
       "2026-02-26": 61,
       "2026-10-16": 135
