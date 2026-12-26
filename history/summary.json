@@ -4,20 +4,19 @@
     "url": "https://kimuk.conare.ac.cr/Search/Results?lookfor=&type=AllFields",
     "icon": "https://icons.duckduckgo.com/ip3/kimuk.conare.ac.cr.ico",
     "slug": "kimuk",
-    "status": "up",
-    "uptime": "98.66%",
-    "uptimeDay": "92.13%",
+    "status": "down",
+    "uptime": "98.67%",
+    "uptimeDay": "92.12%",
     "uptimeWeek": "88.78%",
     "uptimeMonth": "95.90%",
-    "uptimeYear": "92.77%",
-    "time": 4612,
+    "uptimeYear": "92.81%",
+    "time": 4616,
     "timeDay": 950,
     "timeWeek": 1912,
     "timeMonth": 4581,
-    "timeYear": 5617,
+    "timeYear": 5636,
     "dailyMinutesDown": {
-      "2026-03-18": 537,
-      "2026-03-17": 12,
+      "2026-03-18": 317,
       "2026-03-19": 163,
       "2026-03-20": 250,
       "2026-04-07": 1110,
@@ -78,7 +77,8 @@
       "2026-12-20": 433,
       "2026-12-21": 84,
       "2026-12-22": 499,
-      "2026-12-25": 113
+      "2026-12-25": 113,
+      "2026-12-26": 0
     }
   },
   {
@@ -96,9 +96,8 @@
     "timeDay": 1080,
     "timeWeek": 8322,
     "timeMonth": 2668,
-    "timeYear": 2318,
+    "timeYear": 2320,
     "dailyMinutesDown": {
-      "2025-12-26": 89,
       "2025-12-27": 404,
       "2025-12-28": 189,
       "2026-01-06": 63,
@@ -178,7 +177,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/revistas.ucr.ac.cr.ico",
     "slug": "portal-de-revistas",
     "status": "up",
-    "uptime": "98.75%",
+    "uptime": "98.76%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "94.67%",
@@ -187,9 +186,8 @@
     "timeDay": 1266,
     "timeWeek": 1558,
     "timeMonth": 2093,
-    "timeYear": 1556,
+    "timeYear": 1558,
     "dailyMinutesDown": {
-      "2025-12-26": 89,
       "2025-12-27": 59,
       "2026-01-15": 18,
       "2026-01-18": 16,
@@ -228,9 +226,8 @@
     "timeDay": 2406,
     "timeWeek": 2622,
     "timeMonth": 2751,
-    "timeYear": 2921,
+    "timeYear": 2922,
     "dailyMinutesDown": {
-      "2025-12-26": 87,
       "2025-12-27": 59
     }
   },
